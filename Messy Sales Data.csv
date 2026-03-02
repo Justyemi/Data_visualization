@@ -1,0 +1,51 @@
+﻿Order ID,Customer Name,Product,Category,Quantity,Price,Order Date,Ship Date,Region,Sales Rep,Status,Email
+ORD-1001,john smith,laptop,Electronics,5,"$1,250.50",01/15/2024,2024/02/10,NORTH,Mr. John Doe,SHIPPED,john@email.com
+ORD-1002,MARY JOHNSON,LAPTOP,electronics,ten,$450,2024-02-20,15-03-2024,north,Ms. Jane Roe,Pending,mary@
+ORD1003,Robert Brown,Desk Chair,Furniture,3,75.99,15-03-2024,03/20/2024,South,Bob Lee,shipped,robert.brown@email.com
+ORD-1001,john smith,laptop,Electronics,5,"$1,250.50",01/15/2024,01/20/2024,NORTH,Mr. John Doe,SHIPPED,john@email.com
+1005,Lisa Davis,Printer,electronics,-2,$ 450.00,2024/02/10,02-15-2024,east,Sarah Connor,Pending,lisa.davis@company.com
+ORD-1006,MICHAEL WILSON,office desk,FURNITURE,,899,February 20 2024,2024-02-25,West,Ms. Emily Stone,,michael@
+ORD-1007,sarah Parker,Monitor,Electronics,2,$325.99,03/01/2024,2024/03/05,SOUTH,Tom Hardy,Delivered,sarah.parker@email.com
+ORD-1008,DAVID CLARK,DESK CHAIR,furniture,4 units,299.50,10-03-2024,15-03-2024,N,Jane Smith,shipped,david.clark@company
+ORD1009,emma watson,Laptop Stand,Office Supplies,10,$  45.00,2024-03-15,03/18/2024,North,Mike Johnson,CANCELLED,emma@email
+ORD-1010,James Rodriguez,Mouse,electronics,five,25.99,20/03/2024,2024-03-22,EAST,Dr. Lisa Wong,Pending,james.rodriguez@company.com
+,OLIVIA BROWN,Keyboard,Electronics,3,$89.99,March 25 2024,03/28/2024,west,Anna Lee,shipped,olivia@email.com
+ORD-1002,MARY JOHNSON,LAPTOP,electronics,ten,$450,2024-02-20,15-03-2024,north,Ms. Jane Roe,Pending,mary@
+ORD-1011,William Smith,USB Cable,ELECTRONICS,20,$12.50,2024/04/01,04-05-2024,South,Jack Brown,Delivered,william.smith@email.com
+ORD-1012,,Office Chair,Furniture,1,$ 250.00,05/04/2024,2024-04-08,WEST,Nancy White,shipped,customer@email
+ORD1013,SOPHIA MARTINEZ,webcam,electronics,three,125,15-04-2024,20-04-2024,East,Mr. Carlos Diaz,,
+ORD-1014,Noah Johnson,Headphones,Electronics,7,$199.99,April 18 2024,2024/04/22,north,Steve Rogers,PENDING,noah.j@company.com
+ORD-1007,sarah parker,Monitor,Electronics,2,$325.99,03/01/2024,2024/03/05,SOUTH,Tom Hardy,Delivered,sarah.parker@email.com
+ORD-1015,Isabella Chen,MOUSE PAD,office supplies,0,9.99,2024-04-25,04/28/2024,W,Dr. Amy Lin,cancelled,isabella@
+1019,LUCAS BROWN,Laptop Bag,Office Supplies,15 units,$  35.00,30/04/2024,2024-05-03,NORTH,Jennifer Lee,SHIPPED,lucas.brown@company.com
+ORD-1020,mia rodriguez,Flash Drive,Electronics,-5,$22.99,2024/05/05,02-05-2024,south,Tom Wilson,DELIVERED,mia.r@email
+ORD-1021,Ethan Davis,PRINTER PAPER,OFFICE SUPPLIES,,$ 45.00,May 10 2024,2024-05-12,East,,PENDING,ethan.davis@company.com
+,AVA WILSON,Stapler,office supplies,twelve,15.99,15-05-2024,20-05-2024,WEST,Mr. Peter Parker,,ava@email.com
+ORD-1022,Mason Taylor,Desk Lamp,Furniture,4,$79.99,2024/05/18,99/99/9999,North,Lisa Anderson,SHIPPED,mason.taylor@company.com
+ORD1023,HARPER MOORE,notebook,Office Supplies,six,5.50,25-05-2024,2024-05-28,S,Mike Davis,CANCELLED,harper.moore@
+ORD-1024,Logan Anderson,WHITEBOARD,office supplies,2,$150.00,2024-06-01,06/05/2024,west,Dr. Sarah Kim,delivered,logan@company.com
+ORD-1010,James Rodriguez,Mouse,electronics,five,25.99,20/03/2024,2024-03-22,EAST,Dr. Lisa Wong,Pending,james.rodriguez@company.com
+ORD-1025,emma THOMPSON,Scanner,Electronics,1,$325.50,June 10 2024,2024/06/15,North,John Miller,SHIPPED,emma.thompson@email.com
+ORD-1026,,Filing Cabinet,FURNITURE,3,$275,18-06-2024,2024-06-20,SOUTH,Mary Johnson,pending,
+ORD1027,JACOB MARTINEZ,calculator,electronics,eight,29.99,2024/06/22,15-06-2024,E,Mr. David Lee,,jacob@email
+ORD-1028,Amelia Garcia,DESK ORGANIZER,Office Supplies,-1,$18.75,01/07/2024,2024-07-05,West,Susan Brown,Shipped,amelia.garcia@company.com
+1031,benjamin CLARK,Projector,Electronics,2,"$1,850.00",July 8 2024,2024/07/12,north,Rachel Green,DELIVERED,benjamin.clark@email.com
+ORD-1032,CHARLOTTE LEE,paper shredder,office supplies,,$ 95.00,15-07-2024,2024-07-18,EAST,Dr. Monica Bing,CANCELLED,charlotte@
+ORD-1033,Henry White,MONITOR STAND,Furniture,four,55.99,2024/07/20,00/00/0000,South,Ross Geller,pending,henry.white@company.com
+ORD-1002,MARY JOHNSON,LAPTOP,electronics,ten,$450,2024-02-20,15-03-2024,north,Ms. Jane Roe,Pending,mary@
+ORD-1034,Ella Robinson,Extension Cord,Electronics,10,$  24.99,28-07-2024,2024-08-01,WEST,Joey Tribbiani,SHIPPED,ella.robinson@email.com
+,ALEXANDER HALL,bookshelf,FURNITURE,0,$450.00,August 5 2024,2024/08/10,N,Chandler Bing,delivered,alexander@email
+ORD1037,SCARLETT ALLEN,Label Maker,office supplies,two,42.50,2024-08-12,15-08-2024,East,Phoebe Buffay,,scarlett.allen@company.com
+ORD-1038,sebastian YOUNG,DESK FAN,Office Supplies,-3,$ 32.99,20/08/2024,2024-08-22,SOUTH,Mr. Bruce Wayne,SHIPPED,sebastian@
+ORD-1039,Victoria King,Paper Clips,OFFICE SUPPLIES,100 units,3.99,2024/08/25,45/67/2024,west,Diana Prince,PENDING,victoria.king@email.com
+ORD-1040,daniel SCOTT,Conference Phone,electronics,one,$  850,September 1 2024,2024-09-05,North,Clark Kent,DELIVERED,daniel.scott@company.com
+ORD-1010,O'Brien,monitr,FURNITURE,N/A,-150,32/31/2023,Feb-30-2023,Nrth,Dr. Alex Mason,undefined,invalid.email
+ORD1003,José García,Office Desk,office supplies,3 units,$899,March 5 2024,2024/04/10,N,Alex Smith,CANCELLED,bob@company
+ORD-1043,grace HARRIS,Wall Calendar,Office Supplies,25,$8.99,10-09-2024,2024-09-15,EAST,Barry Allen,SHIPPED,grace.harris@email.com
+1044,SAMUEL MARTIN,desk mat,office supplies,seven,$ 19.99,2024/09/18,22-09-2024,S,Dr. Oliver Queen,cancelled,samuel@
+ORD-1045,Chloe Thompson,WIRELESS KEYBOARD,Electronics,,75.50,September 25 2024,2024-09-28,West,Kara Danvers,pending,chloe.thompson@company.com
+ORD1046,MATTHEW GARCIA,Surge Protector,electronics,-7,$  35.99,02/10/2024,2024/10/05,north,Arthur Curry,,matthew.garcia@email
+ORD-1047,penelope WHITE,Hole Punch,Office Supplies,5,12.99,2024-10-10,13/10/2024,SOUTH,Mr. Hal Jordan,Shipped,penelope.white@company.com
+ORD-1001,john smith,laptop,Electronics,5,"$1,250.50",01/15/2024,01/20/2024,NORTH,Mr. John Doe,SHIPPED,john@email.com
+,ADDISON LOPEZ,STICKY NOTES,office supplies,fifty,7.25,October 18 2024,2024-10-20,E,Victor Stone,DELIVERED,addison@email.com
+ORD-1050,Ryan Hernandez,Wireless Mouse,Electronics,8,$  45.99,25-10-2024,2024/10/28,West,Dinah Lance,shipped,ryan.hernandez@company.com
